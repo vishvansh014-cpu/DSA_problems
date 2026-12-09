@@ -1,5 +1,4 @@
 # my_DSA_preblem
-# 💻 My DSA Journey in C++
 
 Welcome to my **Data Structures and Algorithms (DSA)** repository! 
 
