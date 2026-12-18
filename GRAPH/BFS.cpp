@@ -16,7 +16,7 @@ public:
     }
 
     // BFS traversal
-    void bfs(){
+    void bfs(){ //O(V + E)
         queue<int> Q;
         vector<bool> visit(V,false);
 
