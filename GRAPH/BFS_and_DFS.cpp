@@ -37,6 +37,23 @@ public:
         }
         cout<<endl;
     }
+
+    void dfshelper(int u , vector<bool>& visit){
+        cout<<u<<" ";
+        visit[u] = true;
+
+        for(int v : l[u]){
+            if(!visit[v]){
+                dfshelper(v,visit);
+            }
+        }
+    }
+
+    void dfs(){
+        int src = 0; 
+        vector<bool> visit(V,false);
+        dfshelper(src, visit);
+    }
 };
 
 int main(){
@@ -44,8 +61,10 @@ int main(){
     g.addEdges(0,1);
     g.addEdges(1,2);
     g.addEdges(1,3);
-    g.addEdges(2,3);
     g.addEdges(2,4);
 
     g.bfs();
+    g.dfs();
+
+    return 0;
 }
