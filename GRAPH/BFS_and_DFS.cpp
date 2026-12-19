@@ -52,8 +52,22 @@ public:
     void dfs(){
         int src = 0; 
         vector<bool> visit(V,false);
+        // if the graph is not connected
         dfshelper(src, visit);
+        cout<<endl;
     }
+    // void dfs(){
+    //     int src = 0; 
+    //     vector<bool> visit(V,false);
+
+    //     // we add some check to check the graph is connected or not if connected then add that graph as well
+    //     for(int i = 0 ; i < V; i++){
+    //         if(!visit[i]){
+    //             dfshelper(i, visit);
+    //         }
+    //     }
+    //     cout<<endl;
+    // }
 };
 
 int main(){
